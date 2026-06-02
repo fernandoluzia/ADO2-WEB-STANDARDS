@@ -1,0 +1,313 @@
+
+.nav-bars{   /* organization ancoras e buttons*/
+    display: flex;
+    padding: 18px 64px;
+    gap: 24px;
+    margin:16px 64px;
+    
+   .nav-links{
+        display: flex;
+        list-style: none;
+        align-items: center;
+        gap: 24px;
+       
+    }
+    .chevron-down{
+        display: flex;
+    }
+
+   .nav-buttons{
+    margin-left: auto;
+    display: flex;
+    gap: 10px;
+
+    }
+    .button-white{
+        padding: 8px 20px;
+        border: 1px solid black;
+        background-color: white;
+        color: black;
+        gap: 16px;
+    }
+
+    .button-black{
+        padding: 8px 20px;
+        border: 1px solid black;
+        background-color: black;
+        color: white;
+        gap: 16px;
+    }           /* finsh organization ancoras e buttons */
+    
+  } /* organization Blog categories = nav-bras*/
+    .category{
+        display: flex;
+        margin: 16px 64px;
+
+        .blog{
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            padding: 24px 64px 188px;
+            
+        }
+        .blog ul{
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+             list-style: none;
+        }
+        article{
+            display: flex;
+            gap: 24px;
+            align-items: center;
+            margin: 24px 34px 0px 64px;
+            
+         }
+         .nav-title{
+             display: flex;
+             flex-direction: column;
+             gap: 10px;
+             
+         }
+    }         /* finish organization Blog categories = nav-bars */
+
+.hero-header{ /* organization hero header */
+    display: flex;
+    margin: 64px 112px;
+    align-items: center;
+   padding: 112px 64px;
+
+
+    .text{
+     display: flex;
+     flex-direction: column;
+     gap: 24px;
+    }
+
+
+    .forms{
+    align-items: center;
+    padding: 32px 0px;
+    }
+
+
+   .email-input{
+    padding: 10px 24px;
+    gap: 16px;
+   }
+
+    .button-black{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    gap: 16px;
+     }
+
+
+}/*  finish organization hero header */
+
+.footer{ /* organization footer */
+    display: flex;
+    padding: 80px 80px;
+    gap: 180px;
+    border: 1px solid black;
+    margin: 80px 133px;
+  
+
+    .text {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    }
+    .form {
+    display: flex;
+    gap: 24px;
+    }
+    .form button{
+        padding: 12px 24px;
+    }
+
+    .social{
+        display: flex;
+        gap: 40px;
+    }
+    .social h2{
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        white-space: nowrap;
+    }
+
+    .social ul {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        list-style: none;
+        padding: 24px 0px;
+       
+
+    }
+    
+ }  
+ .footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    margin:32px 80px ;
+    padding: 0px 80px;
+    
+   
+}
+
+
+.footer-a{
+    display: flex;
+    gap: 20px;
+    
+}
+
+ /*  finish organization footer*/
+
+ 
+@media (max-width:768px) {/*  nav-bars =10*/
+    .nav-bars img{                  
+    width: 120px;
+    height: auto;
+}
+  .nav-bars {
+    display: flex;
+    flex-direction: column;
+    padding: 14px 24px;
+    gap: 16px;
+  }
+  .nav-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    margin: 0;
+    padding: 16px 0;
+  }
+  .nav-links li {
+    align-self: flex-start;
+    text-align: left;
+  }
+
+  .chevron-down {
+    align-self: flex-start;
+    display: flex;
+   justify-content: center;
+   gap: 257px;
+   justify-content: space-between;
+   display:flex ;
+  }
+  .chevron-down img{
+    width: 16px;
+    height: 16px;
+}
+
+  .nav-buttons button{
+    display: none;
+  }
+  .category{
+      display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    margin: 0;
+    padding: 16px 0;
+  }
+  .imgs{
+      display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    margin: 0;
+  }
+}/*  nav-bars =10*/
+
+ @media (max-width: 768px)  {/* hero-header = 73 */
+    .hero-header{
+     display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    margin: 0;
+    margin: 20px 20px;
+    
+    }
+
+    .text p {
+    width: 350px;
+}
+   .forms {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 350px;
+    gap: 12px;
+    margin-left: 0;
+    margin-right: auto;
+}
+
+.email-input {
+    width: 350px;
+    margin-left: 0;
+    margin-right: auto;
+}
+
+.button-black {
+    width: 350px;
+    margin-left: 0;
+    margin-right: auto;
+   
+}
+
+
+.forms h5 {
+    width: 350px;
+    text-align: left;
+    margin-left: 0;
+    margin-right: auto;
+}
+
+    .hero-header img{
+        width: 350px;
+    }
+   
+ } /* hero-header = 73 */
+
+ @media (max-width: 768px) {    /*footer =9 */
+    .footer{
+     display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    margin: 0;
+    margin: 10px 20px;
+    }
+   .form{
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+   }
+   .social{
+    display: flex;
+    flex-direction: column;
+    
+   }
+    .footer-bottom {
+    display: flex ;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    margin: 20px 20px;
+    }
+
+    .footer-a {
+        display: flex;
+        flex-direction: column ;
+    }
+
+} /*footer =9 */
+
